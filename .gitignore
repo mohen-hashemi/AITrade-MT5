@@ -1,0 +1,15 @@
+# MetaTrader
+*.ex5
+*.log
+*.tmp
+*.cache
+
+# Tester
+Tester/
+
+# Visual Studio Code
+.vscode/
+
+# Windows
+Thumbs.db
+Desktop.ini
